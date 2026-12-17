@@ -5,8 +5,21 @@ entries:
       crypto.support: ed25519,ecdsa,rsa
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
+    appVersion: 1.8.215-17891.0890e0af
+    created: "2026-12-17T16:13:55.086754539Z"
+    description: Blockcast CDN Gateway with ED25519 TLS Support
+    digest: 8cd281caf4cfaed21a24dbc16ffbe76434b0aa602e1fbb7a3505982ed3785843
+    name: cdn-gateway
+    type: application
+    urls:
+    - https://blockcast.github.io/helm-charts/stable/cdn-gateway-1.8.215-17891.0890e0af.tgz
+    version: 1.8.215-17891.0890e0af
+  - annotations:
+      crypto.support: ed25519,ecdsa,rsa
+      tls.protocols: TLSv1.2,TLSv1.3
+    apiVersion: v2
     appVersion: 1.8.214-17858.1dab9c74
-    created: "2026-12-11T05:02:52.52127371Z"
+    created: "2026-12-17T16:13:55.060282361Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 408dd2b7f41030ff1375063984ff4ce66fa1c76135c3b99f490208d26e7a3043
     name: cdn-gateway
@@ -19,7 +32,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.212-17843.d7de42ee
-    created: "2026-12-11T05:02:52.500711775Z"
+    created: "2026-12-17T16:13:55.041057732Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 69d1d4afd1e8bd5b6f68a58c1f3a44ac7e23968282cb216be6d0198aaade771f
     name: cdn-gateway
@@ -32,7 +45,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.210-17746.60c73279
-    created: "2026-12-11T05:02:52.47902349Z"
+    created: "2026-12-17T16:13:55.016237564Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 06ce8851c695e8a4819924ee8bab865f80607028e6d7eb69b425115d9c0e3104
     name: cdn-gateway
@@ -45,7 +58,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.210-17745.d740b1f1
-    created: "2026-12-11T05:02:52.458928005Z"
+    created: "2026-12-17T16:13:54.998295853Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: aed1d144b3315736c589ef31d4db7ffad5834336c4b04bf26e37f24de6f462aa
     name: cdn-gateway
@@ -58,7 +71,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.210-17744.2f070334
-    created: "2026-12-11T05:02:52.438583013Z"
+    created: "2026-12-17T16:13:54.978608318Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 8aba3d222fb7143cdf2920c96f44248eaebf3860bd20fd46758d35715537f39d
     name: cdn-gateway
@@ -71,7 +84,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.209-17736.8ec67dd2
-    created: "2026-12-11T05:02:52.421426808Z"
+    created: "2026-12-17T16:13:54.960121156Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 040b87628480a2e7c4caadaac1306c7a32cc1e1372942e70ae3d0157ef0b767f
     name: cdn-gateway
@@ -84,7 +97,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.207-17721.f4be00b5
-    created: "2026-12-11T05:02:52.402290057Z"
+    created: "2026-12-17T16:13:54.939439059Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 46cd10f41e73a0cd085711de2cdec7e729af27ae6d60fef3b80e8c90d663e6ce
     name: cdn-gateway
@@ -97,7 +110,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.207-17720.b2126fca
-    created: "2026-12-11T05:02:52.380488619Z"
+    created: "2026-12-17T16:13:54.920104508Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 973ddb758e760c96720ef447501491596daba44da24765c0b500c752fc838249
     name: cdn-gateway
@@ -110,7 +123,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.204-17677.58d7efcc
-    created: "2026-12-11T05:02:52.362043651Z"
+    created: "2026-12-17T16:13:54.903736559Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: e9131b9c2f830b207f0b9e1b165f3b2541322f27ed38570c7c8279a5bfc9bf0d
     name: cdn-gateway
@@ -123,7 +136,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.191-17457.b937f9a8
-    created: "2026-12-11T05:02:52.342318725Z"
+    created: "2026-12-17T16:13:54.880580666Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 1a5b5a981cef8fbeb0cbd61c9e5e83bfd7b9dbccc2b63541c71c5d1e605a74ea
     name: cdn-gateway
@@ -136,7 +149,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.189-17447.b0558b53
-    created: "2026-12-11T05:02:52.326587386Z"
+    created: "2026-12-17T16:13:54.854003799Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: d10c724121d5b6940c0fbdb36307038371080a071e5cb1b9aade603e8e75bf60
     name: cdn-gateway
@@ -149,7 +162,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.188-17437.7190f851
-    created: "2026-12-11T05:02:52.306206743Z"
+    created: "2026-12-17T16:13:54.832154119Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 9a23bc344fabfc66790bd1bfcbfa6700376beedacf329e83f26e0a601595a1c1
     name: cdn-gateway
@@ -162,7 +175,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.187-17426.23192b76
-    created: "2026-12-11T05:02:52.288524613Z"
+    created: "2026-12-17T16:13:54.814278881Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: fc0af06a761c56537fa7b4c5fdc39a38a3dd105710077f228b05090224c0984f
     name: cdn-gateway
@@ -175,7 +188,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.181-17368.fb0866a3
-    created: "2026-12-11T05:02:52.268487126Z"
+    created: "2026-12-17T16:13:54.793256928Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: fd3427a2ee27c8dfb50e1a3667ce0488fee1bf8bdd355ac7073c7a81246b434d
     name: cdn-gateway
@@ -188,7 +201,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.160-17296.9da27ada
-    created: "2026-12-11T05:02:52.249088828Z"
+    created: "2026-12-17T16:13:54.771617936Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: ccb882e97a72d9a15f9c6b350ddcd2ae7cf88a7457839b3f5594646e12f94a99
     name: cdn-gateway
@@ -201,7 +214,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.152-17275.7e997b7b
-    created: "2026-12-11T05:02:52.226158657Z"
+    created: "2026-12-17T16:13:54.739607535Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: ed14446f32f5a72d8ca8384dd9ee7d6071063072e9018668febd07ac54483c1d
     name: cdn-gateway
@@ -214,7 +227,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.148-17227.7e0b8b65
-    created: "2026-12-11T05:02:52.201298708Z"
+    created: "2026-12-17T16:13:54.708205521Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 96e000f70a2ad82167956a307dbf51ac05fab829b1c2f47ad63d09f446c00d50
     name: cdn-gateway
@@ -227,7 +240,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.138-17121.a45cbd96
-    created: "2026-12-11T05:02:52.183072989Z"
+    created: "2026-12-17T16:13:54.693513761Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 4ac28315e9e31de1fd46929e692797c06e453ecf8b7cefd6d3435a47a2693a8e
     name: cdn-gateway
@@ -240,7 +253,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.106-16817.6c389e72
-    created: "2026-12-11T05:02:52.164243853Z"
+    created: "2026-12-17T16:13:54.676161277Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 7927f84c3e91e1545c07f75040c13202f3c093d1ab99a7b518885127f45b3181
     name: cdn-gateway
@@ -253,7 +266,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.97-16797.a1be9cf6
-    created: "2026-12-11T05:02:52.658757805Z"
+    created: "2026-12-17T16:13:55.220981401Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: edfe951f260de60b8e8032b1bbb9bc4d32609a5b0a3f32a6f46e3a0461dad2cb
     name: cdn-gateway
@@ -266,7 +279,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.94-16753.7fe01baa
-    created: "2026-12-11T05:02:52.6440135Z"
+    created: "2026-12-17T16:13:55.207032219Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 60be8cb5cd6a10e8971cf855e0e572231c4b86a75027d992289ecadbbf2a6e1f
     name: cdn-gateway
@@ -279,7 +292,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.92-16686.4868b059
-    created: "2026-12-11T05:02:52.631785457Z"
+    created: "2026-12-17T16:13:55.196011169Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 921d364bc94e6de8277a6c0502d6a7c940285f928fe38f983ca46dcec39adeaa
     name: cdn-gateway
@@ -292,7 +305,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.70-16154.435100d8
-    created: "2026-12-11T05:02:52.615549259Z"
+    created: "2026-12-17T16:13:55.174054667Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: a92d0989fe73305f9dfb33f2a4cd376c427858bf305d3edc61a5b37d222a0166
     name: cdn-gateway
@@ -305,7 +318,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.68-16138.bd6f6dae
-    created: "2026-12-11T05:02:52.606616245Z"
+    created: "2026-12-17T16:13:55.159549323Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 62c29b91941251ebfbec245619f968871aed4e448d9b899f52d639ae571bf6c0
     name: cdn-gateway
@@ -318,7 +331,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.56-15992.d2e0124b
-    created: "2026-12-11T05:02:52.595174378Z"
+    created: "2026-12-17T16:13:55.149326334Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 5e73246970e9ac3955da9abd1d491ee7dbe02ab32f31310ba74d7e328c4b3923
     name: cdn-gateway
@@ -331,7 +344,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.56-15982.429a1f7c
-    created: "2026-12-11T05:02:52.585088655Z"
+    created: "2026-12-17T16:13:55.140239678Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 734dbb63dc5c08755a7a031b223f3b61eb9c044056fd98d536a2a5f71dc2c394
     name: cdn-gateway
@@ -344,7 +357,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.54-15972.770fb0bb
-    created: "2026-12-11T05:02:52.571914046Z"
+    created: "2026-12-17T16:13:55.128644535Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 48ec690a3e5e5716cb666adcf207b66d2cf0e9d5ca40e2a56952cab79c6fca7e
     name: cdn-gateway
@@ -357,7 +370,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.51-15866.6b617977
-    created: "2026-12-11T05:02:52.550913446Z"
+    created: "2026-12-17T16:13:55.113682526Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 5d14ddb9d0013ddb41818adbdf79d05a455abcba8d135c68228311bb48dddd47
     name: cdn-gateway
@@ -370,7 +383,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.50-15856.ac827632
-    created: "2026-12-11T05:02:52.541663128Z"
+    created: "2026-12-17T16:13:55.104595731Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 2466f1c0a940a424689831beabd87811d5c7fb077e4bba7203135098b18a6f54
     name: cdn-gateway
@@ -383,7 +396,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.49-15823.495621c8
-    created: "2026-12-11T05:02:52.530217842Z"
+    created: "2026-12-17T16:13:55.094587959Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 333127546670e0f2912958f143eaa92965b31f7ad88304945dc52ce89a1aed06
     name: cdn-gateway
@@ -396,7 +409,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.16-15613.67c62d59
-    created: "2026-12-11T05:02:52.23238072Z"
+    created: "2026-12-17T16:13:54.74962237Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: daa6ab59dc999059ea54a29576674bd207af8847c6224eb42b8162ca0ea0f73c
     name: cdn-gateway
@@ -409,7 +422,7 @@ entries:
       tls.protocols: TLSv1.2,TLSv1.3
     apiVersion: v2
     appVersion: 1.8.15-15597.9d1b6530
-    created: "2026-12-11T05:02:52.210103567Z"
+    created: "2026-12-17T16:13:54.719977212Z"
     description: Blockcast CDN Gateway with ED25519 TLS Support
     digest: 39c98cdfd3612ac2b939993aefb02768e975cae1a737ea0e73de5b02234d09c0
     name: cdn-gateway
@@ -419,8 +432,21 @@ entries:
     version: 1.8.15-15597.9d1b6530
   cdn-gateway-orc8r-prereqs:
   - apiVersion: v2
+    appVersion: 1.8.215-17891.0890e0af
+    created: "2026-12-17T16:13:55.24726284Z"
+    description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
+      per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
+      Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
+      service account cannot manage during helm upgrades. '
+    digest: a25f60e5f5a0119074525461416fcaa166c24d036169c5a69069a3097fdf5f03
+    name: cdn-gateway-orc8r-prereqs
+    type: application
+    urls:
+    - https://blockcast.github.io/helm-charts/stable/cdn-gateway-orc8r-prereqs-1.8.215-17891.0890e0af.tgz
+    version: 1.8.215-17891.0890e0af
+  - apiVersion: v2
     appVersion: 1.8.214-17858.1dab9c74
-    created: "2026-12-11T05:02:52.687431775Z"
+    created: "2026-12-17T16:13:55.242567032Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -433,7 +459,7 @@ entries:
     version: 1.8.214-17858.1dab9c74
   - apiVersion: v2
     appVersion: 1.8.212-17843.d7de42ee
-    created: "2026-12-11T05:02:52.684271371Z"
+    created: "2026-12-17T16:13:55.24135454Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -446,7 +472,7 @@ entries:
     version: 1.8.212-17843.d7de42ee
   - apiVersion: v2
     appVersion: 1.8.210-17746.60c73279
-    created: "2026-12-11T05:02:52.682959876Z"
+    created: "2026-12-17T16:13:55.240071124Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -459,7 +485,7 @@ entries:
     version: 1.8.210-17746.60c73279
   - apiVersion: v2
     appVersion: 1.8.210-17745.d740b1f1
-    created: "2026-12-11T05:02:52.681554796Z"
+    created: "2026-12-17T16:13:55.23858303Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -472,7 +498,7 @@ entries:
     version: 1.8.210-17745.d740b1f1
   - apiVersion: v2
     appVersion: 1.8.210-17744.2f070334
-    created: "2026-12-11T05:02:52.679970529Z"
+    created: "2026-12-17T16:13:55.237212395Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -485,7 +511,7 @@ entries:
     version: 1.8.210-17744.2f070334
   - apiVersion: v2
     appVersion: 1.8.209-17736.8ec67dd2
-    created: "2026-12-11T05:02:52.677630718Z"
+    created: "2026-12-17T16:13:55.235411577Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -498,7 +524,7 @@ entries:
     version: 1.8.209-17736.8ec67dd2
   - apiVersion: v2
     appVersion: 1.8.207-17721.f4be00b5
-    created: "2026-12-11T05:02:52.676236825Z"
+    created: "2026-12-17T16:13:55.233668398Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -511,7 +537,7 @@ entries:
     version: 1.8.207-17721.f4be00b5
   - apiVersion: v2
     appVersion: 1.8.207-17720.b2126fca
-    created: "2026-12-11T05:02:52.674832467Z"
+    created: "2026-12-17T16:13:55.232698344Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -524,7 +550,7 @@ entries:
     version: 1.8.207-17720.b2126fca
   - apiVersion: v2
     appVersion: 1.8.204-17677.58d7efcc
-    created: "2026-12-11T05:02:52.673583509Z"
+    created: "2026-12-17T16:13:55.231686574Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -537,7 +563,7 @@ entries:
     version: 1.8.204-17677.58d7efcc
   - apiVersion: v2
     appVersion: 1.8.191-17457.b937f9a8
-    created: "2026-12-11T05:02:52.672311057Z"
+    created: "2026-12-17T16:13:55.230681074Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -550,7 +576,7 @@ entries:
     version: 1.8.191-17457.b937f9a8
   - apiVersion: v2
     appVersion: 1.8.189-17447.b0558b53
-    created: "2026-12-11T05:02:52.671060912Z"
+    created: "2026-12-17T16:13:55.229723668Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -563,7 +589,7 @@ entries:
     version: 1.8.189-17447.b0558b53
   - apiVersion: v2
     appVersion: 1.8.188-17437.7190f851
-    created: "2026-12-11T05:02:52.669802763Z"
+    created: "2026-12-17T16:13:55.22888433Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -576,7 +602,7 @@ entries:
     version: 1.8.188-17437.7190f851
   - apiVersion: v2
     appVersion: 1.8.187-17426.23192b76
-    created: "2026-12-11T05:02:52.668688187Z"
+    created: "2026-12-17T16:13:55.228015497Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -589,7 +615,7 @@ entries:
     version: 1.8.187-17426.23192b76
   - apiVersion: v2
     appVersion: 1.8.181-17368.fb0866a3
-    created: "2026-12-11T05:02:52.667503325Z"
+    created: "2026-12-17T16:13:55.227133759Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -602,7 +628,7 @@ entries:
     version: 1.8.181-17368.fb0866a3
   - apiVersion: v2
     appVersion: 1.8.160-17296.9da27ada
-    created: "2026-12-11T05:02:52.666180431Z"
+    created: "2026-12-17T16:13:55.226172899Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -615,7 +641,7 @@ entries:
     version: 1.8.160-17296.9da27ada
   - apiVersion: v2
     appVersion: 1.8.152-17275.7e997b7b
-    created: "2026-12-11T05:02:52.664026451Z"
+    created: "2026-12-17T16:13:55.22493703Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -628,7 +654,7 @@ entries:
     version: 1.8.152-17275.7e997b7b
   - apiVersion: v2
     appVersion: 1.8.148-17227.7e0b8b65
-    created: "2026-12-11T05:02:52.661417724Z"
+    created: "2026-12-17T16:13:55.222198411Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -641,7 +667,7 @@ entries:
     version: 1.8.148-17227.7e0b8b65
   - apiVersion: v2
     appVersion: 1.8.138-17121.a45cbd96
-    created: "2026-12-11T05:02:52.660630964Z"
+    created: "2026-12-17T16:13:55.221776046Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -654,7 +680,7 @@ entries:
     version: 1.8.138-17121.a45cbd96
   - apiVersion: v2
     appVersion: 1.8.106-16817.6c389e72
-    created: "2026-12-11T05:02:52.65974603Z"
+    created: "2026-12-17T16:13:55.221373941Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -667,7 +693,7 @@ entries:
     version: 1.8.106-16817.6c389e72
   - apiVersion: v2
     appVersion: 1.8.97-16797.a1be9cf6
-    created: "2026-12-11T05:02:52.691207781Z"
+    created: "2026-12-17T16:13:55.251483453Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -680,7 +706,7 @@ entries:
     version: 1.8.97-16797.a1be9cf6
   - apiVersion: v2
     appVersion: 1.8.94-16753.7fe01baa
-    created: "2026-12-11T05:02:52.690835162Z"
+    created: "2026-12-17T16:13:55.251194746Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -693,7 +719,7 @@ entries:
     version: 1.8.94-16753.7fe01baa
   - apiVersion: v2
     appVersion: 1.8.92-16686.4868b059
-    created: "2026-12-11T05:02:52.69040783Z"
+    created: "2026-12-17T16:13:55.250891549Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -706,7 +732,7 @@ entries:
     version: 1.8.92-16686.4868b059
   - apiVersion: v2
     appVersion: 1.8.70-16154.435100d8
-    created: "2026-12-11T05:02:52.690112608Z"
+    created: "2026-12-17T16:13:55.250079782Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -719,7 +745,7 @@ entries:
     version: 1.8.70-16154.435100d8
   - apiVersion: v2
     appVersion: 1.8.68-16138.bd6f6dae
-    created: "2026-12-11T05:02:52.689718887Z"
+    created: "2026-12-17T16:13:55.249204363Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -732,7 +758,7 @@ entries:
     version: 1.8.68-16138.bd6f6dae
   - apiVersion: v2
     appVersion: 1.8.56-15992.d2e0124b
-    created: "2026-12-11T05:02:52.689390002Z"
+    created: "2026-12-17T16:13:55.248916311Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -745,7 +771,7 @@ entries:
     version: 1.8.56-15992.d2e0124b
   - apiVersion: v2
     appVersion: 1.8.56-15982.429a1f7c
-    created: "2026-12-11T05:02:52.689032672Z"
+    created: "2026-12-17T16:13:55.248647107Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -758,7 +784,7 @@ entries:
     version: 1.8.56-15982.429a1f7c
   - apiVersion: v2
     appVersion: 1.8.54-15972.770fb0bb
-    created: "2026-12-11T05:02:52.688685176Z"
+    created: "2026-12-17T16:13:55.248386813Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -771,7 +797,7 @@ entries:
     version: 1.8.54-15972.770fb0bb
   - apiVersion: v2
     appVersion: 1.8.51-15866.6b617977
-    created: "2026-12-11T05:02:52.688326046Z"
+    created: "2026-12-17T16:13:55.248077731Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -784,7 +810,7 @@ entries:
     version: 1.8.51-15866.6b617977
   - apiVersion: v2
     appVersion: 1.8.50-15856.ac827632
-    created: "2026-12-11T05:02:52.688068166Z"
+    created: "2026-12-17T16:13:55.247833687Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -797,7 +823,7 @@ entries:
     version: 1.8.50-15856.ac827632
   - apiVersion: v2
     appVersion: 1.8.49-15823.495621c8
-    created: "2026-12-11T05:02:52.687789582Z"
+    created: "2026-12-17T16:13:55.247582856Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -810,7 +836,7 @@ entries:
     version: 1.8.49-15823.495621c8
   - apiVersion: v2
     appVersion: 1.8.16-15613.67c62d59
-    created: "2026-12-11T05:02:52.664697731Z"
+    created: "2026-12-17T16:13:55.225217497Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -823,7 +849,7 @@ entries:
     version: 1.8.16-15613.67c62d59
   - apiVersion: v2
     appVersion: 1.8.15-15597.9d1b6530
-    created: "2026-12-11T05:02:52.661955491Z"
+    created: "2026-12-17T16:13:55.222567793Z"
     description: 'Cluster-scoped prerequisites for cdn-gateway-orc8r. Install once
       per cluster/namespace with admin credentials before installing cdn-gateway-orc8r.
       Contains ClusterRoles, ClusterRoleBindings, and GatewayClass that blockcastd''s
@@ -836,8 +862,25 @@ entries:
     version: 1.8.15-15597.9d1b6530
   secret-substrate:
   - apiVersion: v2
+    appVersion: 1.8.215-17891.0890e0af
+    created: "2026-12-17T16:13:55.61823316Z"
+    dependencies:
+    - name: vault
+      repository: https://helm.releases.hashicorp.com
+      version: 0.30.1
+    - name: external-secrets
+      repository: https://charts.external-secrets.io
+      version: 0.18.2
+    description: Vault and External Secrets substrate for operator-run Blockcast PoPs
+    digest: 14b30c5ebb04d9f8c0e8de283596042e3a3c68341859811f678e0257f54b4a36
+    name: secret-substrate
+    type: application
+    urls:
+    - https://blockcast.github.io/helm-charts/stable/secret-substrate-1.8.215-17891.0890e0af.tgz
+    version: 1.8.215-17891.0890e0af
+  - apiVersion: v2
     appVersion: 1.8.214-17858.1dab9c74
-    created: "2026-12-11T05:02:52.981602924Z"
+    created: "2026-12-17T16:13:55.589494849Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -854,7 +897,7 @@ entries:
     version: 1.8.214-17858.1dab9c74
   - apiVersion: v2
     appVersion: 1.8.212-17843.d7de42ee
-    created: "2026-12-11T05:02:52.953725831Z"
+    created: "2026-12-17T16:13:55.570415898Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -871,7 +914,7 @@ entries:
     version: 1.8.212-17843.d7de42ee
   - apiVersion: v2
     appVersion: 1.8.210-17746.60c73279
-    created: "2026-12-11T05:02:52.939079967Z"
+    created: "2026-12-17T16:13:55.554909617Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -888,7 +931,7 @@ entries:
     version: 1.8.210-17746.60c73279
   - apiVersion: v2
     appVersion: 1.8.210-17745.d740b1f1
-    created: "2026-12-11T05:02:52.925834615Z"
+    created: "2026-12-17T16:13:55.535929502Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -905,7 +948,7 @@ entries:
     version: 1.8.210-17745.d740b1f1
   - apiVersion: v2
     appVersion: 1.8.210-17744.2f070334
-    created: "2026-12-11T05:02:52.911988305Z"
+    created: "2026-12-17T16:13:55.515528292Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -922,7 +965,7 @@ entries:
     version: 1.8.210-17744.2f070334
   - apiVersion: v2
     appVersion: 1.8.209-17736.8ec67dd2
-    created: "2026-12-11T05:02:52.897256982Z"
+    created: "2026-12-17T16:13:55.497028999Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -939,7 +982,7 @@ entries:
     version: 1.8.209-17736.8ec67dd2
   - apiVersion: v2
     appVersion: 1.8.207-17721.f4be00b5
-    created: "2026-12-11T05:02:52.882247994Z"
+    created: "2026-12-17T16:13:55.475926285Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -956,7 +999,7 @@ entries:
     version: 1.8.207-17721.f4be00b5
   - apiVersion: v2
     appVersion: 1.8.207-17720.b2126fca
-    created: "2026-12-11T05:02:52.866379772Z"
+    created: "2026-12-17T16:13:55.455964899Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -973,7 +1016,7 @@ entries:
     version: 1.8.207-17720.b2126fca
   - apiVersion: v2
     appVersion: 1.8.204-17677.58d7efcc
-    created: "2026-12-11T05:02:52.852789077Z"
+    created: "2026-12-17T16:13:55.442942284Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -990,7 +1033,7 @@ entries:
     version: 1.8.204-17677.58d7efcc
   - apiVersion: v2
     appVersion: 1.8.191-17457.b937f9a8
-    created: "2026-12-11T05:02:52.840982904Z"
+    created: "2026-12-17T16:13:55.425634456Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1007,7 +1050,7 @@ entries:
     version: 1.8.191-17457.b937f9a8
   - apiVersion: v2
     appVersion: 1.8.189-17447.b0558b53
-    created: "2026-12-11T05:02:52.828407251Z"
+    created: "2026-12-17T16:13:55.410042692Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1024,7 +1067,7 @@ entries:
     version: 1.8.189-17447.b0558b53
   - apiVersion: v2
     appVersion: 1.8.188-17437.7190f851
-    created: "2026-12-11T05:02:52.811277388Z"
+    created: "2026-12-17T16:13:55.386492092Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1041,7 +1084,7 @@ entries:
     version: 1.8.188-17437.7190f851
   - apiVersion: v2
     appVersion: 1.8.187-17426.23192b76
-    created: "2026-12-11T05:02:52.795710608Z"
+    created: "2026-12-17T16:13:55.365186218Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1058,7 +1101,7 @@ entries:
     version: 1.8.187-17426.23192b76
   - apiVersion: v2
     appVersion: 1.8.181-17368.fb0866a3
-    created: "2026-12-11T05:02:52.777582Z"
+    created: "2026-12-17T16:13:55.351984215Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1075,7 +1118,7 @@ entries:
     version: 1.8.181-17368.fb0866a3
   - apiVersion: v2
     appVersion: 1.8.160-17296.9da27ada
-    created: "2026-12-11T05:02:52.762477304Z"
+    created: "2026-12-17T16:13:55.336486539Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1092,7 +1135,7 @@ entries:
     version: 1.8.160-17296.9da27ada
   - apiVersion: v2
     appVersion: 1.8.152-17275.7e997b7b
-    created: "2026-12-11T05:02:52.749095532Z"
+    created: "2026-12-17T16:13:55.32293632Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1109,7 +1152,7 @@ entries:
     version: 1.8.152-17275.7e997b7b
   - apiVersion: v2
     appVersion: 1.8.148-17227.7e0b8b65
-    created: "2026-12-11T05:02:52.734335396Z"
+    created: "2026-12-17T16:13:55.30471242Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1126,7 +1169,7 @@ entries:
     version: 1.8.148-17227.7e0b8b65
   - apiVersion: v2
     appVersion: 1.8.138-17121.a45cbd96
-    created: "2026-12-11T05:02:52.719712055Z"
+    created: "2026-12-17T16:13:55.286743042Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1143,7 +1186,7 @@ entries:
     version: 1.8.138-17121.a45cbd96
   - apiVersion: v2
     appVersion: 1.8.106-16817.6c389e72
-    created: "2026-12-11T05:02:52.706706847Z"
+    created: "2026-12-17T16:13:55.265852918Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1160,7 +1203,7 @@ entries:
     version: 1.8.106-16817.6c389e72
   - apiVersion: v2
     appVersion: 1.8.97-16797.a1be9cf6
-    created: "2026-12-11T05:02:53.035822459Z"
+    created: "2026-12-17T16:13:55.669682387Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1177,7 +1220,7 @@ entries:
     version: 1.8.97-16797.a1be9cf6
   - apiVersion: v2
     appVersion: 1.8.94-16753.7fe01baa
-    created: "2026-12-11T05:02:53.019215373Z"
+    created: "2026-12-17T16:13:55.656461914Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1194,7 +1237,7 @@ entries:
     version: 1.8.94-16753.7fe01baa
   - apiVersion: v2
     appVersion: 1.8.92-16686.4868b059
-    created: "2026-12-11T05:02:53.000413564Z"
+    created: "2026-12-17T16:13:55.637113973Z"
     dependencies:
     - name: vault
       repository: https://helm.releases.hashicorp.com
@@ -1209,4 +1252,4 @@ entries:
     urls:
     - https://blockcast.github.io/helm-charts/stable/secret-substrate-1.8.92-16686.4868b059.tgz
     version: 1.8.92-16686.4868b059
-generated: "2026-12-11T05:02:52.14519289Z"
+generated: "2026-12-17T16:13:54.652957262Z"
